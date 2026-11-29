@@ -5,6 +5,7 @@ All notable changes to this project will be documented in this file.
 ### 7.0
 
 - Fixed overlap in U+2573 ╳ #1414
+- Added Vietnamese support: U+1EA0..U+1EF9, `Ơ ơ Ư ư`, combining hook above U+0309, dot below U+0323 and horn U+031B, and dong sign `₫` U+20AB #185 #1701, thanks @dinhquochan
 
 ### 6.2
 
