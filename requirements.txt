@@ -1,6 +1,6 @@
-fontmake==3.12.1
-glyphsLib==6.13.1
-gftools==0.9.997
+fontmake==3.12.2
+glyphsLib==6.17.2
+gftools==0.10.8
 fontbakery==1.1.0
-ufo2ft==3.9.0
-uharfbuzz==0.55.0
+ufo2ft==3.11.0
+uharfbuzz==0.57.0
