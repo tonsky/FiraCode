@@ -24,7 +24,7 @@ Then:
 
 ### What’s in the box?
 
-Left: ligatures as rendered in Fira Code. Right: same character sequences without ligatures.
+The left column shows Fira Code ligatures, including optional ones. The right column shows the same characters without ligatures. To get the `.=` ligature shown in the Haskell example, [enable the `cv32` character variant](https://github.com/tonsky/FiraCode/wiki/How-to-enable-stylistic-sets).
 
 <img src="./extras/ligatures.png" width="754">
 
